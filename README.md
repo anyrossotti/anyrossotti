@@ -28,5 +28,5 @@ Desarrolladora **Fullstack & Backend Jr** y estudiante avanzada de la Tecnicatur
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
 ## Contacto
-* 💼 **LinkedIn:** https://www.linkedin.com/in/analiarossotti/
-* 📫 **Email:** analia.rossotti@gmail.com
+* 💼 **LinkedIn:** [linkedin.com/in/analiarossotti](https://www.linkedin.com/in/analiarossotti/)
+* 📫 **Email:** `analia.rossotti [at] gmail.com`
