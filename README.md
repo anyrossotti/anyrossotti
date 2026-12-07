@@ -1,43 +1,32 @@
 # Hola, soy Analía 👋
 
-Estudiante de Tecnicatura en Programación en la Universidad Nacional de Hurlingham.
+Desarrolladora **Fullstack & Backend Jr** y estudiante avanzada de la Tecnicatura en Programación en la **Universidad Nacional de Hurlingham (UNAHUR)**. Con trayectoria previa en operaciones financieras y sistemas transaccionales, enfoco mi trabajo en el desarrollo de APIs REST robustas, modelado de datos y aplicaciones web escalables.
 
-💻 Interesada en desarrollo web y backend.
+## Stack Tecnológico
+
+**Frontend**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+**Backend & Bases de Datos**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+
+**Herramientas & Testing**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
 ## Contacto
-📫 analia.rossotti [at] gmail.com  
-💻 https://github.com/anyrossotti
-
-## Tecnologías
-
-![Python](https://img.shields.io/badge/Python-blue)
-![Flask](https://img.shields.io/badge/Flask-black)
-![Java](https://img.shields.io/badge/Java-red)
-![HTML5](https://img.shields.io/badge/HTML5-orange)
-![CSS3](https://img.shields.io/badge/CSS3-blue)
-![MySQL](https://img.shields.io/badge/MySQL-blue)
-![Git](https://img.shields.io/badge/Git-orange)
-
-## Proyectos destacados
-
-🐾 **Sistema de Gestión Web – Pet Shop**  
-**https://github.com/anyrossotti/Sistema-Gestion-PetShop-Flask**  
-Aplicación web con Python (Flask) y MySQL con login de usuarios y panel administrador.  
-Tecnologías: Python • Flask • MySQL • HTML • CSS • Bootstrap
-
-🎮 **Red Water Mystery**  
-https://github.com/anyrossotti/Red-Water-Mystery-Wollok  
-Videojuego desarrollado en Wollok aplicando Programación Orientada a Objetos.
-
-🏦 **Simulador Home Banking**  
-https://github.com/anyrossotti/Simulador-HomeBanking-Java  
-Aplicación en Java por consola para simulación de operaciones bancarias.
-
----
-
-**Actualmente buscando mi primera oportunidad como desarrolladora junior.**
-
-## GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=anyrossotti&show_icons=true&theme=default)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anyrossotti&layout=compact)
+* 💼 **LinkedIn:** [linkedin.com/in/tu-usuario](https://www.linkedin.com/in/tu-usuario)
+* 📫 **Email:** analia.rossotti@gmail.com
